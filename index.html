@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BluePeak Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="BluePeak Studio home">
+      <img src="logo.svg" alt="" width="52" height="52">
+      <span>BluePeak Studio</span>
+    </a>
+
+    <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="eyebrow">Web design with a clear structure</p>
+      <h1>Welcome to BluePeak Studio</h1>
+      <p>BluePeak Studio creates clean, friendly websites for small businesses and personal projects. Every page starts with a strong header, simple navigation, useful content, and a footer that ties everything together.</p>
+      <p>This layout shows how semantic HTML elements organise a page: the header introduces the site, the main area carries the important content, and the footer closes with copyright and contact details.</p>
+      <a class="hero-button" href="#services">Explore services</a>
+    </section>
+
+    <section id="about" class="content-section">
+      <h2>About</h2>
+      <p>We believe a good website should be easy to scan on a phone and comfortable to read on a desktop. Clear spacing, readable type, and consistent colours help visitors find what they need without effort.</p>
+      <p>From a one-page profile to a small business site, the goal is always the same: make the structure obvious, keep the design polished, and ensure every link and button works.</p>
+    </section>
+
+    <section id="services" class="content-section">
+      <h2>Services</h2>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>Website Design</h3>
+          <p>Modern page layouts with balanced spacing, clear headings, and a colour palette that fits your brand.</p>
+        </article>
+        <article class="service-card">
+          <h3>Responsive Layouts</h3>
+          <p>Pages that adapt gracefully from wide desktop screens to small phones, including a working mobile menu.</p>
+        </article>
+        <article class="service-card">
+          <h3>Frontend Development</h3>
+          <p>Hand-written HTML, CSS, and JavaScript for fast pages with interactive details and accessible controls.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section contact-section">
+      <h2>Contact</h2>
+      <p>Have a project in mind? Send a message and tell us what you would like to build.</p>
+      <p><a class="contact-link" href="mailto:hello@example.com">hello@example.com</a></p>
+      <p class="contact-note">Karachi, Pakistan · Available for freelance frontend work</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 BluePeak Studio. All rights reserved.</p>
+    <p class="footer-note">Designed and built with semantic HTML and CSS.</p>
+  </footer>
+</body>
+</html>
